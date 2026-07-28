@@ -94,7 +94,3 @@ The platform uses artificial intelligence to:
 ## Disclaimer
 
 This project is developed for academic and educational purposes. AI-generated recommendations are intended to assist users and should be reviewed before making important career or recruitment decisions.
-
-
-**Institution:** Geethanjali College of Engineering and Technology
-
